@@ -377,7 +377,7 @@ enum Wallpapers {
             }
             var pw = screen.frame.width * screen.backingScaleFactor, ph = screen.frame.height * screen.backingScaleFactor
             if pw > 3840 { ph *= 3840 / pw; pw = 3840 }
-            let url = dir.appendingPathComponent("tuft-\(season.rawValue)-\(time.rawValue)-\(Int(pw))x\(Int(ph))-v3\(stamp).png")
+            let url = dir.appendingPathComponent("tuft-\(season.rawValue)-\(time.rawValue)-\(Int(pw))x\(Int(ph))-v4\(stamp).png")
             jobs.append((screen, url, Int(pw), Int(ph)))
         }
         d.set(orig, forKey: "origWallpapers")

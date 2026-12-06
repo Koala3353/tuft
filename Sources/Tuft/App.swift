@@ -289,6 +289,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         followTimeOfDay()
         applySound()
         if s.syncWeather { syncNow() }
+        if CommandLine.arguments.contains("--ax-setup") {        // for checking the setup button without clicking it
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { [weak self] in self?.setUpAccess() }
+        }
     }
 
     // MARK: Overlays
